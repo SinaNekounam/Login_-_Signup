@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+bcrypt
+pydantic[email]
+PyJWT
+pytest
+httpx
